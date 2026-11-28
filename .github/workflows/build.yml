@@ -38,7 +38,8 @@ jobs:
       - run: npm run build
 
   nav-e2e:
-    runs-on: ubuntu-latest
+    # ubuntu-latest became 26.04 in Nov 2026. Playwright 1.56.1 cannot install Chromium there.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: astro
