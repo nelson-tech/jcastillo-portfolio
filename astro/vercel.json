@@ -13,6 +13,16 @@
       "statusCode": 301
     }
   ],
+  "rewrites": [
+    {
+      "source": "/familytree",
+      "destination": "https://familytree-teal-nine.vercel.app/familytree"
+    },
+    {
+      "source": "/familytree/:path*",
+      "destination": "https://familytree-teal-nine.vercel.app/familytree/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -76,6 +86,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/familytree(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex"
         }
       ]
     }
