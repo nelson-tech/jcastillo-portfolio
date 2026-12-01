@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /familytree
 
 Sitemap: https://www.josecastillocorcuera.com/sitemap.xml
